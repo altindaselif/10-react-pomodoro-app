@@ -1,0 +1,47 @@
+.headerContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5.6rem;
+}
+
+.modesContainer {
+  display: flex;
+  background-color: var(--blue-900);
+  border-radius: 3.15rem;
+  padding: 0.8rem 1.2rem;
+  position: relative;
+  z-index: 10;
+}
+
+.modeButton {
+  font: var(--font-h2);
+  opacity: 0.4;
+  border-radius: 2.65rem;
+  padding: 1.6rem 2.4rem;
+  transition: all 0.3s ease;
+}
+
+.modeButton:hover {
+  opacity: 1;
+}
+
+.modeButton.active {
+  background-color: var(--main-color);
+  color: var(--blue-850);
+  opacity: 1;
+}
+
+@media (max-width: 24em) {
+  .headerContainer {
+    gap: 4rem;
+  }
+
+  .modesContainer {
+    padding: 0.8rem;
+  }
+
+  .modeButton {
+    font: var(--font-h2-mobile);
+  }
+}

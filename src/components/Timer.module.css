@@ -1,0 +1,68 @@
+.timerContainer {
+  position: relative;
+  width: 41rem;
+  height: 41rem;
+  border-radius: 50%;
+  background: linear-gradient(
+    315deg,
+    var(--gradient-1) 0%,
+    var(--gradient-2) 100%
+  );
+  box-shadow:
+    -5rem -5rem 10rem #272c5a,
+    5rem 5rem 10rem #121530;
+  padding: 1.2rem;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.timerInfoContainer {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2.4rem;
+  z-index: 5;
+}
+
+.timerDisplay {
+  font: var(--font-display);
+  letter-spacing: var(--ls-display);
+}
+
+.timerButton {
+  font: var(--font-h1);
+  letter-spacing: var(--ls-h1);
+  text-transform: uppercase;
+  transition: color 0.3s ease;
+  margin-right: -1.5rem;
+}
+
+.timerButton:hover {
+  color: var(--main-color);
+}
+
+@media (max-width: 24em) {
+  .timerContainer {
+    width: 30rem;
+    height: 30rem;
+    padding: 0.8rem;
+  }
+
+  .timerDisplay {
+    font: var(--font-display-mobile);
+    letter-spacing: var(--ls-display-mobile);
+  }
+
+  .timerButton {
+    font: var(--font-h1-mobile);
+    letter-spacing: var(--ls-h1-mobile);
+    margin-right: -1.3rem;
+  }
+}

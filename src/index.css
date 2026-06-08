@@ -1,0 +1,233 @@
+:root {
+  /* Colors */
+  --white: #fff;
+  --black: #000;
+  --blue-950: #14172e;
+  --blue-900: #161932;
+  --blue-850: #1e213f;
+  --blue-100: #d7e0ff;
+  --blue-50: #eff1fa;
+  --grey-400: #bbbdcb;
+  --grey-200: #e4e2e2;
+  --cyan-300: #70f3f8;
+  --red-400: #f87070;
+  --purple-400: #d881f8;
+  --gradient-1: #2e325a;
+  --gradient-2: #0e112a;
+
+  --red-theme: var(--red-400);
+  --cyan-theme: var(--cyan-300);
+  --purple-theme: var(--purple-400);
+
+  /* Typography - Font Family */
+  --font-kumbh: "Kumbh Sans", sans-serif;
+  --font-roboto: "Roboto Slab", sans-serif;
+  --font-space: "Space Mono", sans-serif;
+
+  /* Text Presets */
+  /* Weight Size/Line-Height Family */
+  /* KUMBH SANS */
+  /* Desktop */
+  --kumbh-display: 700 10rem/1.25 var(--font-kumbh);
+  --kumbh-display-ls: -0.5rem;
+
+  --kumbh-h1: 700 1.6rem/1.25 var(--font-kumbh);
+  --kumbh-h1-ls: 1.5rem;
+
+  --kumbh-h2: 700 1.4rem/1.2 var(--font-kumbh);
+
+  /* Mobile */
+  --kumbh-display-m: 700 8rem/1.25 var(--font-kumbh);
+  --kumbh-display-m-ls: -0.5rem;
+
+  --kumbh-h1-m: 700 1.4rem/1.2 var(--font-kumbh);
+  --kumbh-h1-m-ls: 1.3rem;
+
+  --kumbh-h2-m: 700 1.2rem/1.25 var(--font-kumbh);
+
+  /* ROBOTO SLAB */
+  /* Desktop */
+  --roboto-display: 700 10rem/1.3 var(--font-roboto);
+  --roboto-display-ls: 0;
+
+  --roboto-h1: 700 1.6rem/1.25 var(--font-roboto);
+  --roboto-h1-ls: 1.5rem;
+
+  --roboto-h2: 700 1.4rem/1.3 var(--font-roboto);
+
+  /* Mobile */
+  --roboto-display-m: 700 8rem/1.33 var(--font-roboto);
+  --roboto-display-m-ls: 0;
+
+  --roboto-h1-m: 700 1.4rem/1.3 var(--font-roboto);
+  --roboto-h1-m-ls: 1.3rem;
+
+  --roboto-h2-m: 700 1.2rem/1.33 var(--font-roboto);
+
+  /* SPACE MONO */
+  /* Desktop */
+  --space-display: 400 10rem/1.5 var(--font-space);
+  --space-display-ls: -1rem;
+
+  --space-h1: 700 1.6rem/1.5 var(--font-space);
+  --space-h1-ls: 1.5rem;
+
+  --space-h2: 700 1.3rem/1.45 var(--font-space);
+
+  /* Mobile */
+  --space-display-m: 400 8rem/1.2 var(--font-space);
+  --space-display-m-ls: -1rem;
+
+  --space-h1-m: 700 1.4rem/1.5 var(--font-space);
+  --space-h1-m-ls: 1.3rem;
+
+  --space-h2-m: 700 1.2rem/1.5 var(--font-space);
+
+  /* Settings */
+  --settings-header: 700 2.8rem/1.25 var(--font-kumbh);
+
+  --settings-subhead: 700 1.3rem/1.25 var(--font-kumbh);
+  --settings-subhead-ls: 0.5rem;
+
+  --settings-aa-kumbh: 700 1.3rem/1.45 var(--font-kumbh);
+  --settings-aa-roboto: 400 1.6rem/1.25 var(--font-roboto);
+  --settings-aa-space: 700 1.6rem/1.25 var(--font-space);
+
+  --settings-input: 700 1.3rem/1.25 var(--font-kumbh);
+  --settings-label: 700 1.2rem/1.25 var(--font-kumbh);
+  --settings-btn: 700 1.3rem/1.45 var(--font-kumbh);
+
+  /* Spacing */
+  --spacing-1000: 8rem;
+  --spacing-800: 6.4rem;
+  --spacing-700: 5.6rem;
+  --spacing-600: 4.8rem;
+  --spacing-500: 4rem;
+  --spacing-450: 3.6rem;
+  --spacing-400: 3.2rem;
+  --spacing-300: 2.4rem;
+  --spacing-200: 1.6rem;
+  --spacing-100: 0.8rem;
+
+  /* THEMES */
+  body {
+    --main-color: var(--red-400);
+
+    /* Fonts (Desktop) */
+    --font-display: var(--kumbh-display);
+    --ls-display: var(--kumbh-display-ls);
+
+    --font-h1: var(--kumbh-h1);
+    --ls-h1: var(--kumbh-h1-ls);
+
+    --font-h2: var(--kumbh-h2);
+    --font-body: var(--kumbh-h2);
+
+    /* Fonts (Mobile) */
+    --font-display-mobile: var(--kumbh-display-m);
+    --ls-display-mobile: var(--kumbh-display-m-ls);
+
+    --font-h1-mobile: var(--kumbh-h1-m);
+    --ls-h1-mobile: var(--kumbh-h1-m-ls);
+
+    --font-h2-mobile: var(--kumbh-h2-m);
+  }
+
+  /* --- FONT THEMES --- */
+  body.font-roboto {
+    --font-display: var(--roboto-display);
+    --ls-display: var(--roboto-display-ls);
+
+    --font-h1: var(--roboto-h1);
+    --ls-h1: var(--roboto-h1-ls);
+
+    --font-h2: var(--roboto-h2);
+    --font-body: var(--roboto-h2);
+
+    --font-display-mobile: var(--roboto-display-m);
+    --ls-display-mobile: var(--roboto-display-m-ls);
+
+    --font-h1-mobile: var(--roboto-h1-m);
+    --ls-h1-mobile: var(--roboto-h1-m-ls);
+
+    --font-h2-mobile: var(--roboto-h2-m);
+  }
+
+  body.font-space {
+    --font-display: var(--space-display);
+    --ls-display: var(--space-display-ls);
+
+    --font-h1: var(--space-h1);
+    --ls-h1: var(--space-h1-ls);
+
+    --font-h2: var(--space-h2);
+    --font-body: var(--space-h2);
+
+    --font-display-mobile: var(--space-display-m);
+    --ls-display-mobile: var(--space-display-m-ls);
+
+    --font-h1-mobile: var(--space-h1-m);
+    --ls-h1-mobile: var(--space-h1-m-ls);
+
+    --font-h2-mobile: var(--space-h2-m);
+  }
+
+  /* --- COLOR THEMES --- */
+  body.theme-cyan {
+    --main-color: var(--cyan-300);
+  }
+  body.theme-purple {
+    --main-color: var(--purple-400);
+  }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  /* font-size: 10px; */
+  /* 10px / 16px = 0.625 = 62.5% */
+  /* Percentage of user's browser font-size setting */
+  font-size: 62.5%;
+}
+
+button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: inherit;
+  font-family: inherit;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+body {
+  background-color: var(--blue-850);
+  color: var(--blue-100);
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 3.6rem;
+}
+
+:focus-visible {
+  outline: 0.3rem solid var(--main-color);
+  outline-offset: 0.3rem;
+}

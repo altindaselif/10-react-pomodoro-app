@@ -1,0 +1,49 @@
+.radioContainer {
+  display: flex;
+  gap: 1.6rem;
+}
+
+.radioLabel {
+  cursor: pointer;
+  position: relative;
+}
+
+.colorInput {
+  display: none;
+}
+
+.colorCircle {
+  display: block;
+  width: 4rem;
+  height: 4rem;
+  border-radius: 50%;
+  position: relative;
+  transition: outline-offset 0.2s ease;
+}
+
+.radioLabel:hover input:not(:checked) + .colorCircle {
+  outline: 0.15rem solid var(--blue-50);
+  outline-offset: 0.3rem;
+}
+
+.color1 {
+  background-color: var(--red-400);
+}
+.color2 {
+  background-color: var(--cyan-300);
+}
+.color3 {
+  background-color: var(--purple-400);
+}
+
+.colorInput:checked + .colorCircle::before {
+  content: "";
+  position: absolute;
+  top: 45%;
+  left: 50%;
+  width: 0.6rem;
+  height: 1.2rem;
+  border-bottom: 0.2rem solid var(--blue-900);
+  border-right: 0.2rem solid var(--blue-900);
+  transform: translate(-50%, -50%) rotate(45deg);
+}

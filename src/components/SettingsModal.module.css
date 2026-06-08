@@ -1,0 +1,141 @@
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.3);
+  z-index: 100;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modalContainer {
+  position: relative;
+  color: var(--blue-900);
+  width: 100%;
+  max-width: 54rem;
+  background-color: var(--white);
+  border-radius: 2.5rem;
+}
+
+.modalHeaderContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 0.1rem solid var(--grey-200);
+  padding: 3.2rem 3.6rem;
+}
+
+.modalHeader {
+  font: var(--settings-header);
+}
+
+.modalCloseImgPath {
+  fill: var(--grey-400);
+  transition: all 0.3s ease;
+}
+
+.modalCloseButton:hover .modalCloseImgPath {
+  fill: var(--blue-850);
+}
+
+.modalForm {
+  padding: 3.2rem 3.6rem 4.8rem 3.6rem;
+}
+
+.timeSectionContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+}
+
+.formTitle {
+  font: var(--settings-subhead);
+  letter-spacing: var(--settings-subhead-ls);
+  text-transform: uppercase;
+}
+
+.timeElementContainer {
+  display: flex;
+  align-items: center;
+  gap: 2.4rem;
+}
+
+.formDivider {
+  width: 100%;
+  height: 0.1rem;
+  background-color: var(--blue-900);
+  opacity: 0.1;
+  border: none;
+  margin: 2.4rem 0;
+}
+
+.formSectionContainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.submitButton {
+  width: 14rem;
+  height: 5.3rem;
+  background-color: var(--main-color);
+  color: var(--white);
+  font: var(--settings-btn);
+  border-radius: 2.65rem;
+
+  position: absolute;
+  bottom: -2.65rem;
+  left: 50%;
+  transform: translateX(-50%);
+  transition: background-color 0.3s ease;
+}
+
+.submitButton:hover {
+  background-color: color-mix(in srgb, var(--main-color), white 40%);
+}
+
+.hidden {
+  display: none;
+}
+
+@media (max-width: 24em) {
+  .modalContainer {
+    max-width: 32.7rem;
+    border-radius: 1.5rem;
+  }
+
+  .modalHeaderContainer {
+    padding: 1.6rem 2.4rem;
+  }
+
+  .modalForm {
+    padding: 1.6rem 2.4rem 6.4rem 2.4rem;
+  }
+
+  .timeSectionContainer {
+    align-items: center;
+  }
+
+  .formTitle {
+    font: var(--settings-label);
+    letter-spacing: normal;
+  }
+
+  .timeElementContainer {
+    width: 100%;
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+
+  .formSectionContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.6rem;
+  }
+}

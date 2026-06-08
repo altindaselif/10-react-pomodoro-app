@@ -1,0 +1,81 @@
+.timeLabel {
+  display: block;
+  color: var(--blue-850);
+  font: var(--settings-label);
+  opacity: 40%;
+  margin-bottom: 0.8rem;
+}
+
+.inputContainer {
+  width: 14rem;
+  background-color: var(--blue-50);
+  border-radius: 1rem;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.timeInput {
+  width: 100%;
+  color: var(--blue-850);
+  font: var(--settings-input);
+  padding-left: 1.6rem;
+  background: transparent;
+  border: none;
+  outline: none;
+}
+
+.timeInput::-webkit-outer-spin-button,
+.timeInput::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.arrowsContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0;
+}
+
+.arrowUpButton {
+  padding: 1.2rem 1.6rem 0.8rem 1.6rem;
+}
+
+.arrowDownButton {
+  padding: 0.8rem 1.6rem 1.2rem 1.6rem;
+}
+
+.arrowButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  outline: none;
+}
+
+.arrowButton:hover .arrowImgPath {
+  stroke: var(--blue-850);
+}
+
+.arrowImg {
+  display: block;
+}
+
+.arrowImgPath {
+  stroke: var(--grey-400);
+  transition: stroke 0.3s ease;
+}
+
+@media (max-width: 24em) {
+  .timeElement {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .timeLabel {
+    margin-bottom: 0;
+  }
+}
